@@ -4,25 +4,17 @@
 moveForward();
 moveForward();
 moveForward();
-
 turnAround();
-
 moveForward();
 moveForward();
 moveForward();
-
 turnLeft();
-
 moveForward();
 moveForward();
 moveForward();
-
 turnLeft();
-
 moveForward();
-
 turnAround();
-
 moveForward();
 
 
